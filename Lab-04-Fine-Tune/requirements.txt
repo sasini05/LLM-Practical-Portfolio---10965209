@@ -1,0 +1,10 @@
+# python -m pip install -r Lab-04-Fine-Tune/requirements.txt
+transformers>=4.51
+datasets>=3.0
+peft>=0.15
+trl>=0.17
+accelerate>=1.0
+bitsandbytes>=0.45
+pandas>=2.0
+matplotlib>=3.7
+ipykernel>=6.0
