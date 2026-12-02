@@ -27,8 +27,8 @@ The laboratory objectives are to:
 
 | Notebook | Purpose | Key training approach |
 |---|---|---|
-| [`lab04_lora_fine_tuning.ipynb`](notebooks/lab04_lora_fine_tuning.ipynb) | **Experiment 1 — Original LoRA:** complete the core laboratory tasks and establish a fine-tuning baseline | One combined chat-formatted `text` sequence; training loss applied to the full sequence |
-| [`lab04_improved_fine_tuning.ipynb`](notebooks/lab04_improved_fine_tuning.ipynb) | **Experiment 2 — Improved LoRA:** test a targeted change to the training objective | Separate `prompt` / `completion` fields, with `completion_only_loss=True` |
+| [`notebook 1 - lab04_lora_fine_tuning.ipynb`](notebooks/notebook 1 - lab04_lora_fine_tuning.ipynb) | **Experiment 1 — Original LoRA:** complete the core laboratory tasks and establish a fine-tuning baseline | One combined chat-formatted `text` sequence; training loss applied to the full sequence |
+| [`notebook 2 - lab04_improved_fine_tuning.ipynb`](notebooks/notebook 2 -lab04_improved_fine_tuning.ipynb) | **Experiment 2 — Improved LoRA:** test a targeted change to the training objective | Separate `prompt` / `completion` fields, with `completion_only_loss=True` |
 
 Both notebooks load a **fresh copy of the same pretrained model** and generate original-model predictions **before** attaching LoRA adapters. Experiment 2 is a separate run; it does **not** continue training the adapter saved by Experiment 1.
 
@@ -291,6 +291,26 @@ Both experiments were executed in **Google Colab with a Tesla T4 GPU**. A compat
 The dataset is small (**36 fictional Q&A pairs**) and the evaluation contains only **eight questions**. The experiments did not use a separate held-out validation dataset during training. The results therefore provide limited evidence of generalisation. The generated responses were evaluated manually; no large-scale automated accuracy benchmark or human-inter-rater study was performed.
 
 Possible future work includes expanding the domain dataset with **consistent, varied examples**, adding a proper validation split, testing a larger set of held-out questions, and evaluating additional hyperparameters while changing one factor at a time. For use cases requiring reliable retrieval of changing facts, a retrieval-augmented system could be investigated separately; that was **not** part of these experiments.
+
+### Comparison of Original and Improved LoRA Fine-Tuning
+
+Two LoRA fine-tuning approaches were evaluated using the Qwen2.5-0.5B-Instruct model and a dataset of 36 Campus Essentials question-and-answer pairs.
+
+Experiment 1 used full-sequence supervised fine-tuning, while Experiment 2 used prompt–completion formatting with completion-only training loss.
+
+Both fine-tuned models achieved higher BLEU scores than the pretrained Qwen model.
+
+The improved LoRA model achieved the highest known-fact BLEU score of **12.0215**, while the original LoRA model achieved the highest unseen-paraphrase BLEU score of **11.9970**.
+
+These results indicate that the two training approaches produced different levels of textual similarity depending on the evaluation set.
+
+However, both models achieved only **25% fully correct answers (2 out of 8)** in the manual factual evaluation.
+
+This demonstrates that improved BLEU scores do not necessarily indicate improved factual accuracy.
+
+Overall, LoRA successfully enabled parameter-efficient adaptation of the pretrained model, but neither training approach consistently reproduced all domain-specific facts.
+
+Future improvements could include expanding the training dataset, providing more varied examples, experimenting with training hyperparameters, and evaluating performance using a larger set of unseen questions.
 
 ### Learning outcomes and final reflection
 

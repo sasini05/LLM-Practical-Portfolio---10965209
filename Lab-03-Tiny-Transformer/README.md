@@ -14,8 +14,8 @@ Two notebooks document the work:
 
 | Notebook | Purpose |
 |---|---|
-| [Lab 03 — Tiny Transformer](notebooks/lab03_tiny_transformer.ipynb) | Main implementation of the **11 required tasks**, including the 2-layer baseline and a 1-layer comparison. |
-| [Lab 03 — Improvement Experiments](notebooks/lab03_improvement_experiments.ipynb) | Separate follow-up experiments with decoding settings, more data and training, a longer context, common held-out evaluation, and checkpoint verification. |
+| [Lab 03 — Tiny Transformer](notebooks/notebook 1 - lab03_tiny_transformer.ipynb) | Main implementation of the **11 required tasks**, including the 2-layer baseline and a 1-layer comparison. |
+| [Lab 03 — Improvement Experiments](notebooks/notebook 2 - lab03_improvement_experiments.ipynb) | Separate follow-up experiments with decoding settings, more data and training, a longer context, common held-out evaluation, and checkpoint verification. |
 
 **Objectives**
 
