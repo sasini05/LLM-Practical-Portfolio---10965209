@@ -351,25 +351,6 @@ Copy-Item .\eval\results.json .\eval\results_backup.json
 Copy-Item .\eval\summary.csv .\eval\summary_backup.csv
 ```
 
-### 7.3 Suggested submission and Git hygiene
-
-Keep the following in the portfolio: source `.py` files, `GROUP1_GUIDE.md`, the evaluation question file and script, the recorded `eval/summary.csv` and `eval/results.json`, and any actual demonstration screenshots you have taken. The original source handbook PDF should only be included if sharing it is authorised.
-
-Create or update `.gitignore` in the project/repository root to exclude local environments, generated indexes, caches and secrets:
-
-```gitignore
-rag_env/
-.venv/
-__pycache__/
-*.py[cod]
-chroma_db/
-.env
-.env.*
-```
-
-Do not remove your local `chroma_db/` merely because it is ignored by Git: the application uses that folder to store the indexed knowledge base. Reproduction on another machine requires re-ingesting the allowed PDF documents.
-
----
 
 ### Final conclusion
 
