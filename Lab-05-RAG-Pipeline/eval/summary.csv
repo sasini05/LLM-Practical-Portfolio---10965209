@@ -1,0 +1,6 @@
+mode,questions,recall_at_5,hit_at_5,mrr_at_5,keyword_correctness,retrieval_ms,generation_ms,total_ms
+vector,25,0.96,0.96,0.88,0.84,705.6,15918.9,16624.5
+vector_rerank,25,1.0,1,0.89,0.88,3148.8,16752.4,19901.2
+bm25,25,0.96,0.96,0.7613,0.88,628.6,14629.1,15257.6
+hybrid,25,0.96,0.96,0.8533,0.84,2280.8,75149.1,77429.9
+hybrid_rerank,25,1.0,1,0.89,0.88,3842.4,16474.5,20316.9

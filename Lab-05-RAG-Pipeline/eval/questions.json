@@ -1,0 +1,384 @@
+[
+  {
+    "id": "Q01",
+    "question": "How many UGC-approved computing degree programmes are listed in the NSBM handbook?",
+    "reference_answer": "Five degree programmes are listed.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      5
+    ],
+    "keywords": [
+      [
+        "five",
+        "5 degree",
+        "5 programmes",
+        "5 programs"
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "How long does the BSc in Management Information Systems (Special) degree take?",
+    "reference_answer": "It takes 4 years.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      6
+    ],
+    "keywords": [
+      [
+        "4 years",
+        "four years",
+        "four-year",
+        "4-year"
+      ]
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "In which year do Management Information Systems students take their mandatory industry placement?",
+    "reference_answer": "In the third year.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      6
+    ],
+    "keywords": [
+      [
+        "third year",
+        "year 3",
+        "3rd year"
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "What is the module code for Introduction to Computer Science in the Management Information Systems programme?",
+    "reference_answer": "CS101.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      7
+    ],
+    "keywords": [
+      [
+        "CS101.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "What is the module code of the MIS Special Award Project?",
+    "reference_answer": "IS405.6.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      8
+    ],
+    "keywords": [
+      [
+        "IS405.6"
+      ]
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "Does the internship module contribute to the GPA used for MIS award classification?",
+    "reference_answer": "No. It does not contribute to the GPA calculation for award classification.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      8
+    ],
+    "keywords": [
+      [
+        "does not contribute",
+        "does not count",
+        "not included",
+        "excluded",
+        "no,",
+        "no."
+      ]
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What is the duration of the BSc (Honours) in Software Engineering?",
+    "reference_answer": "4 years.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      9
+    ],
+    "keywords": [
+      [
+        "4 years",
+        "four years",
+        "four-year",
+        "4-year"
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "In which year do Software Engineering students undergo compulsory industry training?",
+    "reference_answer": "The third year.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      9
+    ],
+    "keywords": [
+      [
+        "third year",
+        "year 3",
+        "3rd year"
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "What is the module code for Operating Systems in Software Engineering?",
+    "reference_answer": "CS201.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      10
+    ],
+    "keywords": [
+      [
+        "CS201.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What is the module code for the Software Engineering Honours Award Project?",
+    "reference_answer": "SE401.6.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      11
+    ],
+    "keywords": [
+      [
+        "SE401.6"
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Is Artificial Intelligence a core or elective module in the fourth year of Software Engineering?",
+    "reference_answer": "It is an elective module.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      11
+    ],
+    "keywords": [
+      [
+        "elective"
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "How long is the BSc (Honours) in Computer Science degree?",
+    "reference_answer": "4 years.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      12
+    ],
+    "keywords": [
+      [
+        "4 years",
+        "four years",
+        "four-year",
+        "4-year"
+      ]
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "In which year do Computer Science students complete compulsory industry training?",
+    "reference_answer": "The third year.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      12
+    ],
+    "keywords": [
+      [
+        "third year",
+        "year 3",
+        "3rd year"
+      ]
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "What is the module code for Computational Theory in Computer Science?",
+    "reference_answer": "CS303.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      13
+    ],
+    "keywords": [
+      [
+        "CS303.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "What is the module code for Cryptography in the Computer Science programme?",
+    "reference_answer": "CS302.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      13
+    ],
+    "keywords": [
+      [
+        "CS302.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "What is the module code for Artificial Intelligence in the Computer Science degree?",
+    "reference_answer": "CS403.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      14
+    ],
+    "keywords": [
+      [
+        "CS403.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "What is the module code for the Computer Science Honours Award Project?",
+    "reference_answer": "CS401.6.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      14
+    ],
+    "keywords": [
+      [
+        "CS401.6"
+      ]
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "What is the duration of the Computer Networks honours degree?",
+    "reference_answer": "4 years.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      15
+    ],
+    "keywords": [
+      [
+        "4 years",
+        "four years",
+        "four-year",
+        "4-year"
+      ]
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "Which career prospect related to network design is listed for Computer Networks graduates?",
+    "reference_answer": "Network Architect.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      15
+    ],
+    "keywords": [
+      [
+        "Network Architect"
+      ]
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "What is the module code for Network Security in the Computer Networks programme?",
+    "reference_answer": "CN204.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      16
+    ],
+    "keywords": [
+      [
+        "CN204.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q21",
+    "question": "What is the module code for Advanced Routing and Switching?",
+    "reference_answer": "CN301.3.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      16
+    ],
+    "keywords": [
+      [
+        "CN301.3"
+      ]
+    ]
+  },
+  {
+    "id": "Q22",
+    "question": "What is the module code for the Computer Networks Honours Award Project?",
+    "reference_answer": "CN401.6.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      17
+    ],
+    "keywords": [
+      [
+        "CN401.6"
+      ]
+    ]
+  },
+  {
+    "id": "Q23",
+    "question": "How long does the BSc in Multimedia programme take?",
+    "reference_answer": "3 years.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      18
+    ],
+    "keywords": [
+      [
+        "3 years",
+        "three years",
+        "three-year",
+        "3-year"
+      ]
+    ]
+  },
+  {
+    "id": "Q24",
+    "question": "In which year do Multimedia students complete the compulsory 90-day industry training?",
+    "reference_answer": "The third year.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      18
+    ],
+    "keywords": [
+      [
+        "third year",
+        "year 3",
+        "3rd year"
+      ]
+    ]
+  },
+  {
+    "id": "Q25",
+    "question": "What is the module code for the Final Project in Multimedia?",
+    "reference_answer": "MM 1033.",
+    "gold_document_contains": "COMPUTING AWARD HANDBOOK",
+    "gold_pages": [
+      19
+    ],
+    "keywords": [
+      [
+        "MM 1033",
+        "MM1033"
+      ]
+    ]
+  }
+]
