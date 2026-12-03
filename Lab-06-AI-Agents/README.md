@@ -44,3 +44,13 @@ _Explain what you learned from this specific activity in your own words._
 - **Environment / versions:** _To complete._
 - **How to reproduce:** _To complete._
 - **Sources / attribution:** See [portfolio references](../references.md) and list any lab-specific references here.
+
+
+## 4. Part A – Building a Tool-Using AI Agent
+
+The objective of this section is to develop an AI agent
+capable of understanding natural language requests and
+executing external tools using Ollama and LangChain.
+
+The llama3.2:3b model is used for reasoning, tool selection
+and generating final responses.
