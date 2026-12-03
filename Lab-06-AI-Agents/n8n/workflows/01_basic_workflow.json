@@ -1,0 +1,77 @@
+{
+  "name": "Lab 06 - Basic Workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -144,
+        -32
+      ],
+      "id": "5b16a03c-b0df-413c-b0b1-0711e2fa2bdf",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "8508e931-6e98-48eb-aacd-cbaa1b9fe5d5",
+              "name": "lab",
+              "value": "Lab 06 - AI Agents",
+              "type": "string"
+            },
+            {
+              "id": "95b63115-aaa9-4e2f-96d5-de91fd4e3bdd",
+              "name": "message",
+              "value": "Hello from n8n",
+              "type": "string"
+            },
+            {
+              "id": "69cfbd4b-b09e-48b5-b161-6a2773c7a6ee",
+              "name": "status",
+              "value": "Workflow executed successfully",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        80,
+        -32
+      ],
+      "id": "c861f5a2-e04b-448b-b568-b781bfcf302f",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "704a46f2-af37-496d-a9c5-b43b7ab5464d",
+  "meta": {
+    "instanceId": "5691aed26dfb87a6d8ab94027652f23748d79a351eb15f215d6c5027d10e443c"
+  },
+  "nodeGroups": [],
+  "id": "FtY8V0W62MYQPbUJ",
+  "tags": []
+}
