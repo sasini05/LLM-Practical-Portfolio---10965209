@@ -1,46 +1,29 @@
-# Lab 02 — LLM in Everyday Life
 
-> **Status:** Not started — awaiting the assigned laboratory instructions and implementation.  
-> **Related subject:** Applying LLMs to an everyday-life challenge
+# Lab 02 – AI in Everyday Challenges
 
-## 1. Laboratory Session
-- **Lab number and title:** Lab 02 — LLM in Everyday Life
-- **Date completed:** _To complete_
-- **Assigned lab sheet:** _Add filename / reference when available_
+ Overview
+This practical focused on exploring how Large Language Models (LLMs) can be used to address everyday challenges through creative problem-solving and product development.
 
-## 2. Objective
-_Describe the actual objective given in the lab sheet, in your own words._
+Our group was assigned the challenge of reducing single-use plastic consumption among university students. To address this problem, we developed a product concept called **EcoReward**.
 
-## 3. Tasks and Implementation
+ Problem Statement
+Single-use plastic is commonly used by university students for food packaging, drinks and other daily activities. Reducing this usage can be challenging because convenient and affordable alternatives are not always available.
 
-### Task checklist
-- [ ] Read the lab sheet and transcribe the actual assigned tasks below.
-- [ ] Implement each task in an appropriately named notebook, script, or document.
-- [ ] Record the environment, dependencies, dataset/model and important settings.
-- [ ] Verify reproducibility and correctness.
+ Proposed Solution – EcoReward
+EcoReward is a proposed system that encourages students to adopt environmentally friendly habits by rewarding them with EcoPoints for reducing single-use plastic.
 
-### Task 1 — _Add title from the lab sheet_
-**Approach:** _To complete._  
-**Implementation:** _Add link to a notebook or code file._  
-**Verification:** _Explain how correctness was checked._
+ Key Features
+ 
+- Students earn EcoPoints for using reusable cups and water bottles.
+- Additional points are awarded for choosing plastic-free packaging and returning reusable food containers.
+- Students can track their points and sustainable activities.
+- An AI-powered Eco Assistant provides personalised sustainability tips and weekly summaries.
 
-## 4. Results and Evidence
+Role of Large Language Models
+LLMs were used as a product-development assistant to help generate ideas, refine the product concept, identify possible features and support the design of the EcoReward system.
 
-| Task / experiment | Evidence link | Result and interpretation |
-|---|---|---|
-| _Task name_ | _Link to notebook, results, or screenshot_ | _Actual result; do not invent outputs_ |
+The LLM was also considered as part of the proposed Eco Assistant, helping users understand their points and receive personalised recommendations.
 
-_Use descriptive evidence names, e.g. `screenshots/task-01-output.png`. Screenshots should supplement working code, not replace it._
-
-## 5. Observations
-- **What worked:** _To complete with actual observations._
-- **Challenges and solutions:** _To complete._
-- **Limitations / possible improvements:** _To complete._
-
-## 6. Learning Outcomes
-_Explain what you learned from this specific activity in your own words._
-
-## 7. References and Reproducibility (recommended)
-- **Environment / versions:** _To complete._
-- **How to reproduce:** _To complete._
-- **Sources / attribution:** See [portfolio references](../references.md) and list any lab-specific references here.
+ Conclusion
+ 
+This practical helped us explore how LLMs can support creative problem-solving and product development. Through EcoReward, we proposed a way to encourage university students to reduce plastic consumption by combining a reward-based system with AI-powered assistance.

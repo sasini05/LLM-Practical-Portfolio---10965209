@@ -30,7 +30,7 @@ _To be updated with the actual technologies and versions used in each lab (e.g.,
 3. Open and run the relevant notebook, following its documented setup steps.
 4. Compare generated results with the evidence provided.
 
-_Exact package-installation commands will be added when the first lab is implemented._
+
 
 
 

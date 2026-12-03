@@ -1,34 +1,20 @@
-# Python and notebooks
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-.pytest_cache/
+# Virtual environment
 .venv/
-venv/
-env/
 
-# Operating system and editor files
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+# Python cache files
+__pycache__/
+*.pyc
 
-# Secrets
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
 .env
-.env.*
-!.env.example
-*.pem
-*.key
+credentials/
 
-# Local experiment logs and caches
-wandb/
-mlruns/
-.cache/
+# Generated databases
+data/vector_store/
+data/memory/
 
-# Large downloadable model artifacts (link externally when needed)
-*.safetensors
-*.gguf
-*.ckpt
-
-# Local raw/personal datasets (use separate citations or approved links)
-**/data/raw/
+# Generated test files
+outputs/test_files/

@@ -1,7 +1,11 @@
-# Group Activity — Participation Record
+# Group Members
 
-> Although the in-class activity may be collaborative, the assessed portfolio is individual. Record information accurately and follow privacy/consent expectations.
+| Student Name   | Student ID |
+|---|---|
+| Bastian Goonewardena | 10965225
+| Tikiri Abeywickrama  | 10965209
+| Aththanayaka Oshadhee | 10965287
+| Visha Peiris       |   10965288
+| Galla Gamage        |  10965234
 
-- **Challenge assigned:** _To complete_
-- **Group members / roles (if required and appropriate):** _To complete_
-- **My individual contribution:** _To complete_
+
